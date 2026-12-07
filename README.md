@@ -5,6 +5,18 @@ A responsive weather application built with React.js that provides real-time wea
 
 **Live Demo:** [Explore Weatherly](https://weather-app-one-peach-50.vercel.app/)
 
+## Screenshots
+
+### 1. Homepage
+![Weatherly Homepage](screenshots/weatherly-home.png)
+
+### 2. Weather Search Results
+![Weatherly Weather Results](screenshots/weatherly-results.png)
+
+### 3. Responsive Mobile View
+![Weatherly Mobile View](screenshots/weatherly-mobile.png)
+
+
 ## Features
 
 - Search for weather information by city.
