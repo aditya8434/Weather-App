@@ -11,7 +11,7 @@ A responsive weather application built with React.js that provides real-time wea
 ![Weatherly Homepage](screenshots/weatherly-home.png)
 
 ### 2. Weather Search Results
-![Weatherly Weather Results](screenshots/weatherly-results.png)
+![Weatherly Weather Results](screenshots/weatherly-result.png)
 
 ### 3. Responsive Mobile View
 ![Weatherly Mobile View](screenshots/weatherly-mobile.png)
@@ -33,15 +33,6 @@ A responsive weather application built with React.js that provides real-time wea
 - **API:** OpenWeatherMap API
 - **Development Tools:** Git, GitHub, ESLint
 
-## Screenshots
-
-<!-- Add your actual project screenshots here -->
-
-### Homepage
-![Weatherly Homepage](screenshots/weatherly-home.png)
-
-### Weather Results
-![Weatherly Results](screenshots/weatherly-results.png)
 
 ## Installation
 
